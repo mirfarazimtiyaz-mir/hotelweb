@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>TravelEase | Book & Track Your Journey</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f7fa;
+        }
+
+        /* ===== HEADER ===== */
+        header {
+            background: #00205c;
+            padding: 15px 30px;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+
+        .nav-buttons button {
+            background: transparent;
+            border: 1px solid #fff;
+            color: #fff;
+            padding: 8px 14px;
+            margin-left: 10px;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+
+        .nav-buttons button:hover {
+            background: #fff;
+            color: #00205c;
+        }
+
+        /* ===== SERVICES ===== */
+        .services {
+            background: white;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .service-card {
+            padding: 15px 20px;
+            border-radius: 8px;
+            background: #eef2ff;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .service-card:hover {
+            background: #dbe4ff;
+        }
+
+        /* ===== SEARCH ===== */
+        .search-box {
+            max-width: 1000px;
+            margin: 30px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .search-box h2 {
+            margin-bottom: 15px;
+        }
+
+        .search-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 15px;
+        }
+
+        .search-grid input {
+            padding: 10px;
+            font-size: 14px;
+        }
+
+        .search-btn {
+            background: #ff6f00;
+            color: white;
+            border: none;
+            padding: 12px;
+            font-size: 16px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        /* ===== TRACKING ===== */
+        .tracking {
+            max-width: 1000px;
+            margin: 40px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        .tracking input {
+            width: 100%;
+            padding: 12px;
+            margin-top: 10px;
+        }
+
+        /* ===== HOMESTAY ===== */
+        .homestay {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 25px;
+        }
+
+        .homestay-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .home-card {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+        }
+
+        .home-card h4 {
+            margin: 10px 0;
+        }
+
+        /* ===== FOOTER ===== */
+        footer {
+            background: #00205c;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>TravelEase</h1>
+    <div class="nav-buttons">
+        <button>Login</button>
+        <button>Register</button>
+    </div>
+</header>
+
+<section class="services">
+    <div class="service-card">Flights</div>
+    <div class="service-card">Hotels</div>
+    <div class="service-card">Trains</div>
+    <div class="service-card">Buses</div>
+    <div class="service-card">Homestays</div>
+    <div class="service-card">Tracking</div>
+</section>
+
+<section class="search-box">
+    <h2>Search Your Journey</h2>
+    <div class="search-grid">
+        <input type="text" placeholder="From">
+        <input type="text" placeholder="To">
+        <input type="date">
+        <input type="date">
+        <button class="search-btn">Search</button>
+    </div>
+</section>
+
+<section class="tracking">
+    <h2>Track Your Booking</h2>
+    <p>Enter your Booking ID to track your journey or stay</p>
+    <input type="text" placeholder="Enter Booking ID">
+</section>
+
+<section class="homestay">
+    <h2>Popular Homestays</h2>
+    <div class="homestay-cards">
+        <div class="home-card">
+            <h4>Mountain View Villa</h4>
+            <p>Manali</p>
+            <p>₹3,500 / night</p>
+        </div>
+        <div class="home-card">
+            <h4>Beachside Cottage</h4>
+            <p>Goa</p>
+            <p>₹4,200 / night</p>
+        </div>
+        <div class="home-card">
+            <h4>Royal Heritage Stay</h4>
+            <p>Jaipur</p>
+            <p>₹2,800 / night</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    © 2025 TravelEase. All Rights Reserved.
+</footer>
+
+</body>
+</html>
